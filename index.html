@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Sky Charge Squadron</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%2365f0ff' d='M32 4 44 42 32 36 20 42z'/%3E%3Cpath fill='%23fff27c' d='M26 44h12l-6 16z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="gameCanvas" width="480" height="720" aria-label="Sky Charge Squadron game canvas"></canvas>
+
+      <section class="hud" aria-live="polite">
+        <div class="hud-row">
+          <span>Score <strong id="score">0</strong></span>
+          <span>Best <strong id="bestScore">0</strong></span>
+          <span>Lv <strong id="level">1</strong></span>
+        </div>
+        <div class="hud-row">
+          <span>HP <strong id="hp">5</strong></span>
+          <span>Items <strong id="items">3</strong></span>
+          <span>CD <strong id="itemCooldown">Ready</strong></span>
+          <button id="soundToggle" class="hud-button" type="button" aria-label="Toggle sound">Sound On</button>
+        </div>
+        <div class="hud-row compact">
+          <span id="stateBadge">Ready</span>
+        </div>
+        <div class="bar-label">Charge</div>
+        <div class="meter"><div id="chargeFill"></div></div>
+        <div id="bossPanel" class="boss-panel">
+          <div class="bar-label">Boss</div>
+          <div class="meter boss"><div id="bossFill"></div></div>
+        </div>
+      </section>
+
+      <section id="overlay" class="overlay">
+        <div class="overlay-content">
+          <p class="eyebrow">Canvas Shooter</p>
+          <h1>Sky Charge Squadron</h1>
+          <p id="overlayText">三關 Boss 戰，使用已生成 sprite 素材、城市捲動背景與雲朵視差。</p>
+          <div class="controls-list">
+            <span>Move: WASD / Arrow</span>
+            <span>Shoot: Space</span>
+            <span>Item: E</span>
+            <span>Pause: P</span>
+          </div>
+          <button id="startButton" type="button">Start Mission</button>
+        </div>
+      </section>
+
+      <section class="touch-controls" aria-label="Mobile controls">
+        <div id="stickBase" class="stick-base"><div id="stickKnob" class="stick-knob"></div></div>
+        <div class="touch-actions">
+          <button id="touchItem" type="button">Item</button>
+          <button id="touchShoot" type="button">Fire</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js?v=20260528-clouds"></script>
+  </body>
+</html>

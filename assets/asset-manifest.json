@@ -1,0 +1,52 @@
+{
+  "sprites": {
+    "player": {
+      "sheet": "assets/sprites/player-sheet.png",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": 3,
+      "actions": ["left", "right", "roll"]
+    },
+    "bosses": {
+      "level1": {
+        "sheet": "assets/sprites/boss-level-1-sheet.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 3,
+        "actions": ["idle", "attack", "hit"]
+      },
+      "level2": {
+        "sheet": "assets/sprites/boss-level-2-sheet.png",
+        "frameWidth": 256,
+        "frameHeight": 256,
+        "frames": 3,
+        "actions": ["idle", "attack", "hit"]
+      },
+      "level3": {
+        "sheet": "assets/sprites/boss-level-3-sheet.png",
+        "frameWidth": 384,
+        "frameHeight": 384,
+        "frames": 3,
+        "actions": ["idle", "attack", "hit"]
+      }
+    }
+  },
+  "backgrounds": {
+    "cityScroll": {
+      "image": "assets/backgrounds/city-scroll.png",
+      "width": 1024,
+      "height": 2048,
+      "scrollDirection": "down",
+      "tileMode": "vertical-repeat"
+    },
+    "clouds": {
+      "sheet": "assets/backgrounds/clouds-sheet.png",
+      "width": 1024,
+      "height": 1024,
+      "columns": 3,
+      "rows": 2,
+      "sprites": 6,
+      "usage": "parallax-overlay"
+    }
+  }
+}
